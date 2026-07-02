@@ -1,2 +1,2 @@
-# test1
-thử 
+ten = input("Tên bạn là gì? ")
+print("Xin chào", ten)
